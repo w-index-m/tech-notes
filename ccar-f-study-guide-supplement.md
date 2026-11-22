@@ -1,6 +1,6 @@
-# CCA-F 試験対策 補足資料(スライド版由来)
+# CCAR-F 試験対策 補足資料(スライド版由来)
 
-> `cca-f-study-guide.md`(本編)と合わせて読むための補足。Anthropic公式のPDF形式対策教材(スライド137枚)を確認したところ、本編のMarkdownには無かった説明・切り口がいくつかあったため、重複を避けてこちらにまとめている。
+> `ccar-f-study-guide.md`(本編)と合わせて読むための補足。Anthropic公式のPDF形式対策教材(スライド137枚)を確認したところ、本編のMarkdownには無かった説明・切り口がいくつかあったため、重複を避けてこちらにまとめている。
 
 ---
 
@@ -24,7 +24,7 @@
 
 ## 1. 超基礎編(そもそもの用語)
 
-CCA-Fの前提知識として、非エンジニアにも分かるよう噛み砕いた説明。
+CCAR-Fの前提知識として、非エンジニアにも分かるよう噛み砕いた説明。
 
 - **チャットとAPIの違い**: 普段のチャット画面は「人が操作して返事をもらう」だけだが、APIは「プログラム同士が直接データをやり取りする窓口」。宅配便で例えると、手渡しがチャット、伝票付きの配送がAPI。この「伝票の情報」にあたるのが `stop_reason` や `isError` のようなステータス・フラグ。
 - **ステータス/フラグとは**: 人間向けの「文章」とは別に付いている、プログラム向けの「短い合図」。信号機の色や宅配の「配達完了/不在」のように、表現の揺れなく機械的に判断させるための仕組み。だから「テキストに"done"が含まれるか」で判定せず `stop_reason` を見る。
@@ -36,7 +36,7 @@ CCA-Fの前提知識として、非エンジニアにも分かるよう噛み砕
 
 ### 制度面(2026年7月時点)
 - 2026年6月30日にProctorFree→Pearson VUEへ移行。公式模擬試験は廃止され、Exam Guide PDF内のサンプル12問が公式に確認できる唯一の演習材料。
-- 資格ファミリーはCCA-Fに加え Associate-Foundations($99)・Developer-Foundations($125)・Architect-Professional($175)の計4資格に拡大。
+- 資格ファミリーはCCAR-Fに加え Associate-Foundations($99)・Developer-Foundations($125)・Architect-Professional($175)の計4資格に拡大。
 - 出題形式(4択のみ/4択+複数選択)は情報源により記載が割れているため、受験直前に公式ガイドで要確認。
 - 出題対象外として明記: モデルのファインチューニング、API課金計算の詳細、OAuthの詳細実装。
 
@@ -259,9 +259,9 @@ RAG = 外部の文書から関連情報を検索し、それをコンテキス�
 ## 13. おすすめの学習リソース(英語)
 
 - **Anthropic Academy(公式・無料)**: 13コース全てが試験に直結。特に「Tool Use」「Agents」トラックが費用対効果最高。`anthropic.skilljar.com`
-- **公式Exam Guide PDF + サンプル問題**: 必読。ただし公式練習問題は本番より易しいので「満点=準備万端」ではない点に注意。CCA-F公式試験ページ(要Partner Network)から入手。
+- **公式Exam Guide PDF + サンプル問題**: 必読。ただし公式練習問題は本番より易しいので「満点=準備万端」ではない点に注意。CCAR-F公式試験ページ(要Partner Network)から入手。
 - **コミュニティ製study guide(GitHub)**: Paul Larionovのリポジトリ(4ヶ国語対応。`github.com/paullarionov/claude-certified-architect`)、Daron Yondemのexam guideが定評あり。
-- **Reddit r/ClaudeAI**: "CCA-F"で検索すると合格者・不合格者の体験談が多数。特に不合格者のスレッドは「何でつまずいたか」の実例が豊富。
+- **Reddit r/ClaudeAI**: "CCAR-F"で検索すると合格者・不合格者の体験談が多数。特に不合格者のスレッドは「何でつまずいたか」の実例が豊富。
 - **Claude Certification Guide**: 30レッスン・250問以上の無料演習(mock exam / glossary / quick reference)。`claudecertificationguide.com`
 
 推奨される学習の型: 「先に何か1つ実際に作ってみる(例: サブエージェント2〜3体を使うClaude Codeプロジェクト)→ Academyコースを一通り読む → 各ドメインにつき10個の「システムが壊れている」想定問答を自分で書き出す」という順番。
@@ -270,4 +270,4 @@ RAG = 外部の文書から関連情報を検索し、それをコンテキス�
 
 ---
 
-*本資料はAnthropic公式ドキュメント(docs.claude.com / code.claude.com)、Anthropic Academy(anthropic.skilljar.com)のコースカタログ、および複数の第三者資格対策サイトの情報を照合してまとめたPDF/スライド教材から、`cca-f-study-guide.md`に無かった内容を抽出・整理したものです。実際の試験内容・配点・出題傾向は変更される可能性があるため、受験前に公式情報を必ず確認してください。*
+*本資料はAnthropic公式ドキュメント(docs.claude.com / code.claude.com)、Anthropic Academy(anthropic.skilljar.com)のコースカタログ、および複数の第三者資格対策サイトの情報を照合してまとめたPDF/スライド教材から、`ccar-f-study-guide.md`に無かった内容を抽出・整理したものです。実際の試験内容・配点・出題傾向は変更される可能性があるため、受験前に公式情報を必ず確認してください。*

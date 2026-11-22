@@ -1,8 +1,8 @@
-# CCA-F Exam Prep Supplement (Derived from the Slide Deck)
+# CCAR-F Exam Prep Supplement (Derived from the Slide Deck)
 
-> Translated from the Japanese original: `cca-f-study-guide-supplement.md`
+> Translated from the Japanese original: `ccar-f-study-guide-supplement.md`
 
-> A supplement meant to be read alongside `cca-f-study-guide.md` (the main guide). After reviewing Anthropic's official PDF-format prep materials (a 137-slide deck), I found several explanations and angles that weren't in the main guide's Markdown, so I've compiled them here separately to avoid duplication.
+> A supplement meant to be read alongside `ccar-f-study-guide.md` (the main guide). After reviewing Anthropic's official PDF-format prep materials (a 137-slide deck), I found several explanations and angles that weren't in the main guide's Markdown, so I've compiled them here separately to avoid duplication.
 
 ---
 
@@ -26,7 +26,7 @@
 
 ## 1. Absolute Basics (Terminology 101)
 
-Foundational background for CCA-F, broken down so even non-engineers can follow.
+Foundational background for CCAR-F, broken down so even non-engineers can follow.
 
 - **The difference between chat and the API**: An everyday chat screen is just "a human operates it and gets a reply back," but the API is "a window where programs exchange data directly with each other." To use a delivery analogy: chat is handing something over in person, while the API is delivery with an attached slip. What corresponds to the information on that "slip" are status/flags like `stop_reason` and `isError`.
 - **What a status/flag is**: A short "signal" meant for programs, separate from the human-readable "text." Like the colors of a traffic light, or "delivered/not home" for a courier, it's a mechanism for making mechanical judgments without ambiguity in wording. That's why you check `stop_reason` rather than judging "whether the text contains the word 'done.'"
@@ -38,7 +38,7 @@ Foundational background for CCA-F, broken down so even non-engineers can follow.
 
 ### System details (as of July 2026)
 - On June 30, 2026, the exam moved from ProctorFree to Pearson VUE. The official mock exam was discontinued, making the 12 sample questions inside the Exam Guide PDF the only officially confirmed practice material.
-- The certification family has expanded beyond CCA-F to four certifications total: Associate-Foundations ($99), Developer-Foundations ($125), and Architect-Professional ($175).
+- The certification family has expanded beyond CCAR-F to four certifications total: Associate-Foundations ($99), Developer-Foundations ($125), and Architect-Professional ($175).
 - Sources disagree on the question format (single-select 4-choice only, vs. a mix of single- and multi-select), so verify with the official guide right before your exam.
 - Explicitly listed as out of scope: model fine-tuning, detailed API billing calculations, and detailed OAuth implementation.
 
@@ -261,9 +261,9 @@ A mechanism that, if you're sending the same content every time, lets you cache 
 ## 13. Recommended Learning Resources (English)
 
 - **Anthropic Academy (official, free)**: All 13 courses are directly relevant to the exam. The "Tool Use" and "Agents" tracks offer the best return on time invested. `anthropic.skilljar.com`
-- **Official Exam Guide PDF + sample questions**: Required reading. Note, however, that the official practice questions are easier than the real exam, so "a perfect score" doesn't mean "fully prepared." Available from the CCA-F official exam page (Partner Network access required).
+- **Official Exam Guide PDF + sample questions**: Required reading. Note, however, that the official practice questions are easier than the real exam, so "a perfect score" doesn't mean "fully prepared." Available from the CCAR-F official exam page (Partner Network access required).
 - **Community-made study guides (GitHub)**: Paul Larionov's repository (available in 4 languages, `github.com/paullarionov/claude-certified-architect`) and Daron Yondem's exam guide both have good reputations.
-- **Reddit r/ClaudeAI**: Searching "CCA-F" turns up many accounts from both passers and failers. The threads from people who failed are especially rich with concrete examples of "what tripped them up."
+- **Reddit r/ClaudeAI**: Searching "CCAR-F" turns up many accounts from both passers and failers. The threads from people who failed are especially rich with concrete examples of "what tripped them up."
 - **Claude Certification Guide**: 30 lessons and 250+ free practice questions (mock exam / glossary / quick reference). `claudecertificationguide.com`
 
 Recommended study pattern: "First, actually build something yourself (e.g., a Claude Code project using 2-3 subagents) → read through the Academy courses in full → for each domain, write out 10 of your own 'the system is broken like this' practice Q&As."
@@ -272,4 +272,4 @@ Recommended study pattern: "First, actually build something yourself (e.g., a Cl
 
 ---
 
-*This material was compiled from a PDF/slide deck that cross-references Anthropic's official documentation (docs.claude.com / code.claude.com), the Anthropic Academy (anthropic.skilljar.com) course catalog, and information from several third-party certification prep sites, extracting and organizing content not found in `cca-f-study-guide.md`. Actual exam content, scoring, and question trends are subject to change, so be sure to verify against official information before taking the exam.*
+*This material was compiled from a PDF/slide deck that cross-references Anthropic's official documentation (docs.claude.com / code.claude.com), the Anthropic Academy (anthropic.skilljar.com) course catalog, and information from several third-party certification prep sites, extracting and organizing content not found in `ccar-f-study-guide.md`. Actual exam content, scoring, and question trends are subject to change, so be sure to verify against official information before taking the exam.*

@@ -881,4 +881,4 @@ Organizations nominate hands-on software engineers with a track record of buildi
 
 ## Where This Note Fits
 
-This is a study note specifically for Anthropic's **official** training materials (Academy and Camp) — distinct from Claude CCA-F exam prep or GitHub strategy guides — and is expected to be revised as further sessions and materials become available.
+This is a study note specifically for Anthropic's **official** training materials (Academy and Camp) — distinct from Claude CCAR-F exam prep or GitHub strategy guides — and is expected to be revised as further sessions and materials become available.

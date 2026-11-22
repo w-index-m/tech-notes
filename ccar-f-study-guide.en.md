@@ -1,8 +1,8 @@
-# Claude Certified Architect - Foundations (CCA-F) Exam Study Guide
+# Claude Certified Architect - Foundations (CCAR-F) Exam Study Guide
 
-> Translated from the Japanese original: `cca-f-study-guide.md`
+> Translated from the Japanese original: `ccar-f-study-guide.md`
 
-> This guide systematically covers the 5 domains of the CCA-F exam, based on Anthropic's official documentation (docs.claude.com / code.claude.com) and information from several third-party certification prep sites. It is written with the actual exam format (scenario-based, 4-choice questions) in mind, and each item also notes "How this is tested on the exam" where relevant.
+> This guide systematically covers the 5 domains of the CCAR-F exam, based on Anthropic's official documentation (docs.claude.com / code.claude.com) and information from several third-party certification prep sites. It is written with the actual exam format (scenario-based, 4-choice questions) in mind, and each item also notes "How this is tested on the exam" where relevant.
 
 ---
 
@@ -58,7 +58,7 @@ Since an abstract explanation alone can be hard to follow, let's trace turn by t
 - **Model-driven (recommended)**: Claude judges which tool to call next based on the conversational context at each step. Highly flexible, and able to handle unexpected situations
 - **Predefined decision tree**: Follows a fixed, predetermined order of tool calls. Suited to simple tasks, but lacks flexibility and isn't really "agentic"
 
-CCA-F tests your judgment of "why choose an agentic architecture, and when is a simple workflow sufficient?" When a task is deterministic with few branches, a workflow is appropriate; when it requires exploration or adaptive judgment, an agent is appropriate.
+CCAR-F tests your judgment of "why choose an agentic architecture, and when is a simple workflow sufficient?" When a task is deterministic with few branches, a workflow is appropriate; when it requires exploration or adaptive judgment, an agent is appropriate.
 
 ## 1-3. Subagents and Context Isolation
 
@@ -588,7 +588,7 @@ Domain 5's concept of an "independent review instance" is also tested in the CI/
 
 ## Supplement 3: The AI Fluency Framework (the 4D Framework)
 
-A foundational thinking framework for collaborating with AI, covered in Anthropic Academy's introductory course "AI Fluency: Framework & Foundations." It is positioned as prerequisite knowledge for CCA-F.
+A foundational thinking framework for collaborating with AI, covered in Anthropic Academy's introductory course "AI Fluency: Framework & Foundations." It is positioned as prerequisite knowledge for CCAR-F.
 
 | Element | Content |
 |---|---|

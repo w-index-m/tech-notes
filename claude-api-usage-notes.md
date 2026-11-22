@@ -1,6 +1,6 @@
 # Claudeをより使いこなす: API機能ガイド
 
-> [Claude Cookbook](https://platform.claude.com/cookbook/)(Anthropic公式のAPI活用レシピ集)から、特に実用性の高いトピックを厳選して整理した開発者向けノート。これまでの `cca-f-study-guide` や `claude-camp-training-notes` が「Claude Code(CLI)の使い方」「資格対策」「組織研修」中心だったのに対し、こちらは **Claude API / Agent SDKを使って自分のアプリにClaudeを組み込む** 側の知識。
+> [Claude Cookbook](https://platform.claude.com/cookbook/)(Anthropic公式のAPI活用レシピ集)から、特に実用性の高いトピックを厳選して整理した開発者向けノート。これまでの `ccar-f-study-guide` や `claude-camp-training-notes` が「Claude Code(CLI)の使い方」「資格対策」「組織研修」中心だったのに対し、こちらは **Claude API / Agent SDKを使って自分のアプリにClaudeを組み込む** 側の知識。
 >
 > サンプルコードはPython SDK(`anthropic`パッケージ)を想定。
 

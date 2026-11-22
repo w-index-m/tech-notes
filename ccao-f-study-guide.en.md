@@ -6,7 +6,7 @@
 >
 > ⚠️ **Important note**: According to the official Pearson VUE page, **the content of this exam is scheduled to be updated starting December 7, 2026** (the updated exam guide is expected to be published on November 17, 2026). This guide is based on version 1.0 (effective July 2026). If you are taking the exam on or after December 7, be sure to check the latest version of the exam guide.
 >
-> Note: CCAO-F (Claude Certified **Associate** - Foundations) is a **separate credential** from `cca-f-study-guide.md` (Claude Certified **Architect** - Foundations, exam code CCAR-F), which already exists in this repository. The Associate version (this guide) is aimed at **business roles** and assumes no programming or API experience, while the Architect version is aimed at **technical practitioners** working with agent design, MCP, and Claude Code.
+> Note: CCAO-F (Claude Certified **Associate** - Foundations) is a **separate credential** from `ccar-f-study-guide.md` (Claude Certified **Architect** - Foundations, exam code CCAR-F), which already exists in this repository. The Associate version (this guide) is aimed at **business roles** and assumes no programming or API experience, while the Architect version is aimed at **technical practitioners** working with agent design, MCP, and Claude Code.
 >
 > **Background**: In March 2026, Anthropic launched the "Claude Partner Network (CPN)" with a $100 million investment to help partner companies adopt Claude. Initially, only a technical certification for architects (Claude Certified Architect, Foundations) was offered, but as promised — "additional certifications for sellers, architects, and developers will be introduced later this year" — the program expanded to a four-certification structure, including this credential (CCAO-F), in July 2026.
 
@@ -344,7 +344,7 @@ Claude certifications consisted of only CCAR-F when the Claude Partner Network l
 |---|---|---|---|---|
 | Claude Certified Associate – Foundations | CCAO-F | $99 | 60 | Business roles that use Claude at work (this guide) |
 | Claude Certified Developer – Foundations | CCDV-F | $125 | 53 | Engineers building with the Claude API/Agent SDK |
-| Claude Certified Architect – Foundations | CCAR-F | $125 | 60 | Architects designing production solutions (covered by `cca-f-study-guide.md` in this repository) |
+| Claude Certified Architect – Foundations | CCAR-F | $125 | 60 | Architects designing production solutions (covered by `ccar-f-study-guide.md` in this repository) |
 | Claude Certified Architect – Professional | CCAR-P | $175 | 63 | Mid-to-senior architects and tech leads |
 
 The basic rule of thumb is to choose by job function: CCAO-F for roles that don't assume coding, CCDV-F for roles doing development work with the Claude API/MCP. Note also that **CCAO-F does not count toward Anthropic's Partner Network tier requirements** (it's positioned as a credential for individual skill verification, per a third-party source).

@@ -68,7 +68,7 @@ The developer of Ephe (a Markdown app) has stated explicitly that they built it 
 
 **The role of this repository (tech-notes)**
 
-This repo runs on two pillars: GitHub growth tips (like gaining followers) and study notes for Claude certifications (e.g., CCA-F). To keep the two from blending together, certification prep material is kept in a separate file (`cca-f-study-guide.pptx`).
+This repo runs on two pillars: GitHub growth tips (like gaining followers) and study notes for Claude certifications (e.g., CCAR-F). To keep the two from blending together, certification prep material is kept in a separate file (`ccar-f-study-guide.pptx`).
 
 ---
 
@@ -246,10 +246,10 @@ A point system built up through commenting on and upvoting others' submissions. 
 
 - Ask Claude a question, or share an article you found → keep only the parts that hold up as reasonably factual, and add/update the slides accordingly.
 - When a new topic comes up, add a slide to the appropriate section (2 through 6).
-- Content related to Claude CCA-F exam prep is *not* included in this file — it's managed separately in `cca-f-study-guide.pptx`.
+- Content related to Claude CCAR-F exam prep is *not* included in this file — it's managed separately in `ccar-f-study-guide.pptx`.
 
 **Division of responsibility (two-file system)**
 
-| `github-strategy-guide.pptx` | `cca-f-study-guide.pptx` |
+| `github-strategy-guide.pptx` | `ccar-f-study-guide.pptx` |
 |---|---|
 | General GitHub growth and operation know-how | Claude Certified Architect – Foundations exam prep |

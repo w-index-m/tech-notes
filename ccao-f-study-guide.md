@@ -4,7 +4,7 @@
 >
 > ⚠️ **重要な注意**: Pearson VUE公式ページによると、**2026年12月7日より本試験の内容が更新される**予定です(更新版試験ガイドは2026年11月17日公開予定)。本書はバージョン1.0(2026年7月発効)に基づいています。12月7日以降に受験する場合は、必ず最新版の試験ガイドを確認してください。
 >
-> 前提: CCAO-F(Claude Certified **Associate** - Foundations)は、本リポジトリに既にある `cca-f-study-guide.md`(Claude Certified **Architect** - Foundations、試験コードCCAR-F)とは**別の資格**です。Associate版(本書)はプログラミング・API経験を前提としない**ビジネス職向け**、Architect版はエージェント設計・MCP・Claude Codeを扱う**技術者向け**です。
+> 前提: CCAO-F(Claude Certified **Associate** - Foundations)は、本リポジトリに既にある `ccar-f-study-guide.md`(Claude Certified **Architect** - Foundations、試験コードCCAR-F)とは**別の資格**です。Associate版(本書)はプログラミング・API経験を前提としない**ビジネス職向け**、Architect版はエージェント設計・MCP・Claude Codeを扱う**技術者向け**です。
 >
 > **背景**: Anthropicは2026年3月、パートナー企業のClaude導入支援を目的とした「Claude Partner Network(CPN)」を$1億の投資で発足させました。当初提供されたのはアーキテクト向けの技術認定(Claude Certified Architect, Foundations)のみでしたが、「今年後半にセラー・アーキテクト・デベロッパー向けの追加認定を導入する」との予告どおり、2026年7月に本資格(CCAO-F)を含む4資格体制に拡大しています。
 
@@ -342,7 +342,7 @@ Claude認定資格は、2026年3月のClaude Partner Network発足時にはCCAR-
 |---|---|---|---|---|
 | Claude Certified Associate – Foundations | CCAO-F | $99 | 60問 | 業務でClaudeを使うビジネス職(本書) |
 | Claude Certified Developer – Foundations | CCDV-F | $125 | 53問 | Claude API・Agent SDKで開発するエンジニア |
-| Claude Certified Architect – Foundations | CCAR-F | $125 | 60問 | 本番ソリューションを設計するアーキテクト(本リポジトリの`cca-f-study-guide.md`対応) |
+| Claude Certified Architect – Foundations | CCAR-F | $125 | 60問 | 本番ソリューションを設計するアーキテクト(本リポジトリの`ccar-f-study-guide.md`対応) |
 | Claude Certified Architect – Professional | CCAR-P | $175 | 63問 | ミドル〜シニアのアーキテクト・テックリード |
 
 コーディングを前提としない業務であればCCAO-F、Claude API・MCPを使った開発を担う立場であればCCDV-F、というように担当業務で選ぶのが基本的な考え方。なお、**CCAO-FはAnthropicのPartner Networkのティア要件にはカウントされない**(個人のスキル証明を目的とした資格という位置づけ、第三者情報源より)。

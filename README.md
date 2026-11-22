@@ -10,15 +10,15 @@ Claude に質問しながら、少しずつ Markdown / PowerPoint ファイル�
 - [`github-strategy-guide.pptx`](./github-strategy-guide.pptx) — GitHubでの育て方・運用ノウハウ(プロフィール最適化・OSS貢献・宣伝チャネルの実例ケーススタディなど)をまとめたパワーポイント(日本語)。**今後はこのファイルを改版していく形で育てる**
 - [`github-strategy-guide.en.md`](./github-strategy-guide.en.md) — 上記の英語訳(Markdown、共有用)
 
-### Claude Certified Architect - Foundations (CCA-F) 試験対策
-- [`cca-f-study-guide.pptx`](./cca-f-study-guide.pptx) — 参考書をスライド形式でまとめたパワーポイント版(全137枚、図解付き、日本語)
-- [`cca-f-study-guide.md`](./cca-f-study-guide.md) — 参考書 Markdown版(本編、日本語)
-- [`cca-f-study-guide.en.md`](./cca-f-study-guide.en.md) — 本編の英語訳(共有用)
-- [`cca-f-study-guide-supplement.md`](./cca-f-study-guide-supplement.md) — 本編に無かった内容の補足資料(日本語)
-- [`cca-f-study-guide-supplement.en.md`](./cca-f-study-guide-supplement.en.md) — 補足資料の英語訳(共有用)
+### Claude Certified Architect - Foundations (CCAR-F) 試験対策
+- [`ccar-f-study-guide.pptx`](./ccar-f-study-guide.pptx) — 参考書をスライド形式でまとめたパワーポイント版(全137枚、図解付き、日本語)
+- [`ccar-f-study-guide.md`](./ccar-f-study-guide.md) — 参考書 Markdown版(本編、日本語)
+- [`ccar-f-study-guide.en.md`](./ccar-f-study-guide.en.md) — 本編の英語訳(共有用)
+- [`ccar-f-study-guide-supplement.md`](./ccar-f-study-guide-supplement.md) — 本編に無かった内容の補足資料(日本語)
+- [`ccar-f-study-guide-supplement.en.md`](./ccar-f-study-guide-supplement.en.md) — 補足資料の英語訳(共有用)
 
 ### Claude Certified Associate - Foundations (CCAO-F) 試験対策
-- [`ccao-f-study-guide.pptx`](./ccao-f-study-guide.pptx) — 参考書をスライド形式でまとめたパワーポイント版(全20枚、日本語)。非エンジニア向け資格(CCA-Fとは別資格)
+- [`ccao-f-study-guide.pptx`](./ccao-f-study-guide.pptx) — 参考書をスライド形式でまとめたパワーポイント版(全20枚、日本語)。非エンジニア向け資格(CCAR-Fとは別資格)
 - [`ccao-f-study-guide.md`](./ccao-f-study-guide.md) — 参考書 Markdown版(本編、日本語)。Anthropic公式Exam Guide(英語版・日本語版)を一次情報として作成
 - [`ccao-f-study-guide.en.md`](./ccao-f-study-guide.en.md) — 本編の英語訳(共有用)
 
@@ -53,15 +53,15 @@ Notes are gradually written into Markdown / PowerPoint files by asking Claude qu
 - [`github-strategy-guide.pptx`](./github-strategy-guide.pptx) — Slide deck (Japanese) on growing a GitHub presence (profile optimization, contributing to OSS, real-world promotion channel case studies, etc.). **This file is revised over time going forward**
 - [`github-strategy-guide.en.md`](./github-strategy-guide.en.md) — English translation (Markdown, for sharing)
 
-### Claude Certified Architect - Foundations (CCA-F) exam prep
-- [`cca-f-study-guide.pptx`](./cca-f-study-guide.pptx) — Slide-deck (PowerPoint) version of the study guide, 137 slides with diagrams (Japanese)
-- [`cca-f-study-guide.md`](./cca-f-study-guide.md) — Study guide, Markdown version (main, Japanese)
-- [`cca-f-study-guide.en.md`](./cca-f-study-guide.en.md) — English translation of the main guide (for sharing)
-- [`cca-f-study-guide-supplement.md`](./cca-f-study-guide-supplement.md) — Supplementary notes not covered in the main guide (Japanese)
-- [`cca-f-study-guide-supplement.en.md`](./cca-f-study-guide-supplement.en.md) — English translation of the supplement (for sharing)
+### Claude Certified Architect - Foundations (CCAR-F) exam prep
+- [`ccar-f-study-guide.pptx`](./ccar-f-study-guide.pptx) — Slide-deck (PowerPoint) version of the study guide, 137 slides with diagrams (Japanese)
+- [`ccar-f-study-guide.md`](./ccar-f-study-guide.md) — Study guide, Markdown version (main, Japanese)
+- [`ccar-f-study-guide.en.md`](./ccar-f-study-guide.en.md) — English translation of the main guide (for sharing)
+- [`ccar-f-study-guide-supplement.md`](./ccar-f-study-guide-supplement.md) — Supplementary notes not covered in the main guide (Japanese)
+- [`ccar-f-study-guide-supplement.en.md`](./ccar-f-study-guide-supplement.en.md) — English translation of the supplement (for sharing)
 
 ### Claude Certified Associate - Foundations (CCAO-F) exam prep
-- [`ccao-f-study-guide.pptx`](./ccao-f-study-guide.pptx) — Slide-deck (PowerPoint) version of the study guide, 20 slides (Japanese). For non-engineers — a separate credential from CCA-F
+- [`ccao-f-study-guide.pptx`](./ccao-f-study-guide.pptx) — Slide-deck (PowerPoint) version of the study guide, 20 slides (Japanese). For non-engineers — a separate credential from CCAR-F
 - [`ccao-f-study-guide.md`](./ccao-f-study-guide.md) — Study guide, Markdown version (main, Japanese), built from Anthropic's official Exam Guide (English and Japanese editions)
 - [`ccao-f-study-guide.en.md`](./ccao-f-study-guide.en.md) — English translation of the main guide (for sharing)
 
