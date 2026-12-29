@@ -35,6 +35,7 @@ Claude に質問しながら、少しずつ Markdown / PowerPoint ファイル�
 
 ### PyTorch / 深層学習(Zero to Mastery PyTorchコース)
 - [`pytorch-deep-learning-notes.md`](./pytorch-deep-learning-notes.md) — [Zero to Mastery: Learn PyTorch for Deep Learning](https://github.com/mrdbourke/pytorch-deep-learning) コースの学習ノート(日本語)。機械学習の基礎(0章)から、PyTorch基礎・学習ワークフロー・分類・Computer Vision・カスタムデータセット・コードのモジュール化・転移学習・実験管理・Vision Transformer論文の再現実装・モデルデプロイ(00〜09章)までを網羅
+- [`pentest-vs-vuln-scan-notes.md`](./pentest-vs-vuln-scan-notes.md) — 脆弱性スキャンとペネトレーションテストの違いを整理した学習ノート(日本語)。両者の定義・比較表・混同されやすいポイント・レッドチーム演習やバグバウンティとの違い・関連資格(OSCP・CEH等)・実施フローをまとめる
 
 ### その他
 - [`claude-github-notes.md`](./claude-github-notes.md) — Claude の資格・利用メモと GitHub の利用法に関する初期メモ
