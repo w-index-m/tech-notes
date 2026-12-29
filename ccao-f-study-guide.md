@@ -77,7 +77,7 @@ Associate候補者は、基本的な質疑応答の利用を超えた行動を�
 
 ---
 
-# 分野1: Task Definition and Prompting(配点15%)
+# 分野1: Task Definition and Prompting / タスク定義とプロンプト作成(配点15%)
 
 ## 公式の学習目標(試験ガイドより)
 
@@ -117,7 +117,7 @@ Associate候補者は、基本的な質疑応答の利用を超えた行動を�
 
 ---
 
-# 分野2: Output Evaluation and Quality Control(配点20%・最重要)
+# 分野2: Output Evaluation and Quality Control / 出力の評価と品質管理(配点20%・最重要)
 
 ## 公式の学習目標(試験ガイドより)
 
@@ -157,7 +157,7 @@ Claudeは引用番号や具体的な数値といった「具体的に見える�
 
 ---
 
-# 分野3: Capability, Model, and Context Selection(配点15%)
+# 分野3: Capability, Model, and Context Selection / 能力・モデル・コンテキストの選択(配点15%)
 
 ## 公式の学習目標(試験ガイドより)
 
@@ -194,7 +194,7 @@ Claudeは引用番号や具体的な数値といった「具体的に見える�
 
 ---
 
-# 分野4: Workflow Design and Integration(配点18%)
+# 分野4: Workflow Design and Integration / ワークフロー設計と統合(配点18%)
 
 ## 公式の学習目標(試験ガイドより)
 
@@ -226,7 +226,7 @@ Claudeを導入する際、「何ができて、何ができないか」をス�
 
 ---
 
-# 分野5: Configuration and Knowledge Management(配点15%)
+# 分野5: Configuration and Knowledge Management / 設定とナレッジ管理(配点15%)
 
 ## 公式の学習目標(試験ガイドより)
 
@@ -262,7 +262,7 @@ Google Drive・Gmailなど外部ツールと接続し、実データを参照し
 
 ---
 
-# 分野6: Responsible Use, Data Protection, and Governance(配点17%)
+# 分野6: Responsible Use, Data Protection, and Governance / 責任ある利用・データ保護・ガバナンス(配点17%)
 
 ## 公式の学習目標(試験ガイドより)
 
