@@ -995,6 +995,25 @@ Anthropic Partner Academyで「Claude Certified Associate - Foundations Prep Cou
 
 参考: [Claude Academy — A closer look at Diligence](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence)
 
+### 問題41(Workflow Design and Integration) — 公式学習プラットフォームより
+
+**設問**: 全国の担当者から毎週メールで届く学会への参加報告を、まとめの資料にしている。今は届いたメールを1通ずつ開き、本文をコピーしてClaudeのチャットに貼り付けており、毎週かなりの時間がかかるうえ、貼り忘れも起きている。Teamプランを使っており、OwnerがGoogle Workspaceのコネクタを組織で有効にしている。報告のメールは件名の形式が決まっている。この作業の設計として最も適切なものはどれか。
+
+- A. 自分でGmailのコネクタを認証し、件名で報告のメールを探して読ませる。**(正解)**
+- B. 各担当者に、報告をメールではなく共有の表に書き込んでもらうよう頼む。
+- C. 件名で探した報告のメールを毎週PDFに書き出し、Projectにアップロードする。
+- D. カレンダーのコネクタで、担当者の予定から学会への参加状況を読ませる。
+
+**解説**: 決め手は、毎週届く報告メールを1通ずつ手でコピーしており時間がかかり貼り忘れも起きている点と、**組織でGmailコネクタがすでに有効になっている**点。Aだけが、Claudeに直接メールを検索・読取させることで手作業と貼り忘れの両方を解消する。件名の形式が決まっているため、検索条件も明確に指定できる。
+
+- **B(担当者に書き方を変えてもらう)が不正解な理由**: 全国の担当者の報告手順自体を変える必要があり、すでにメールで届いている情報を使うという現在の問題を直接解決しない。
+- **C(毎週PDF化してアップロード)が不正解な理由**: PDF化は変化しない資料をProjectに置く場合には有効だが、毎週の書き出し作業自体は残り、書き出し忘れによる漏れも防げない。
+- **D(カレンダーコネクタを使う)が不正解な理由**: カレンダーから分かるのは参加の有無までで、報告メールに書かれた学会の内容(本来必要な情報)は取り出せない。
+
+これは分野4の「Repeatable Workflow Design」(手作業・非構造的な定型タスクに、コネクタを含む再現可能な設計を適用する)の典型例。Google Workspaceのコネクタは、Team/EnterpriseプランでOwnerが組織有効化した上で**各自が自分のアカウントで認証**し、**接続した本人の権限で動作する**という仕組みも併せて問われている。
+
+参考: [Claude Help Center — Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)
+
 ---
 
 *本書はAnthropic公式試験ガイド Version 1.1(2026年12月7日発効、原文入手・確認済み)+ 旧Version 1.0(2026年7月発効)+ Pearson VUE公式ページ + 第三者記事 + Udemy模擬試験 + 公式学習プラットフォームの問題を統合して作成した学習資料です。試験ガイドは予告なく変更されることがあるため、受験前に必ずAnthropic Partner Academyで最新版を確認してください。*
