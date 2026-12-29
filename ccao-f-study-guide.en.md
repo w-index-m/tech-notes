@@ -4,7 +4,7 @@
 
 > This guide treats the **official Anthropic Exam Guide (version 1.0, effective July 2026; both the English version and the official Japanese translation were checked)** as its primary source, and supplements and cross-checks it against several articles the user collected (the official blog, exam-experience reports, the official Pearson VUE page, and actual sample practice questions). The "Detailed Objectives by Domain" and the "3 Official Sample Questions" sections are reproduced from the official translation as-is.
 >
-> ⚠️ **Important note**: According to the official Pearson VUE page, **the content of this exam is scheduled to be updated starting December 7, 2026** (the updated exam guide is expected to be published on November 17, 2026). This guide is based on version 1.0 (effective July 2026). If you are taking the exam on or after December 7, be sure to check the latest version of the exam guide.
+> 🔴 **About the exam update dated December 7, 2026**: As confirmed on the official Pearson VUE page, the content of the CCAO-F exam **was updated on December 7, 2026** (CCAR-F is unaffected and was not updated). The number of questions increased from 60 to **70 (60 scored + 10 unscored trial questions)**, and the exam domains were **reorganized from 7 domains to 6** (see the "3. Exam Domains and Weighting" section for details). This guide's **Domain 1–7 commentary and the domain tags in the question bank are based on the 7-domain structure of version 1.0, effective July 2026 (pre-update)**. The underlying content (skills such as prompt design, output evaluation, and governance) is, for the most part, still valid under the new structure, but please refer to the new structure (below) for the official domain names and weighting. The detailed Learning Objectives for the new 6 domains have not yet been confirmed and will be added once they are.
 >
 > Note: CCAO-F (Claude Certified **Associate** - Foundations) is a **separate credential** from `ccar-f-study-guide.md` (Claude Certified **Architect** - Foundations, exam code CCAR-F), which already exists in this repository. The Associate version (this guide) is aimed at **business roles** and assumes no programming or API experience, while the Architect version is aimed at **technical practitioners** working with agent design, MCP, and Claude Code.
 >
@@ -42,7 +42,7 @@ The exam is designed around a **Minimally Qualified Candidate (MQC)** profile �
 |---|---|
 | Certification | Claude Certified Associate – Foundations |
 | Exam code | CCAO-F |
-| Number of questions | 60 |
+| Number of questions | On or before December 6, 2026: 60 / **On or after December 7, 2026: 70 (60 scored + 10 unscored trial questions)** |
 | Question format | Multiple-choice and multiple-select questions. Each question specifies how many answers to select |
 | Time limit | 120 minutes |
 | Delivery | Proctored: online proctoring, a testing center, or both, depending on program policy |
@@ -57,7 +57,30 @@ This exam uses a **criterion-referenced assessment**. Each candidate is measured
 
 ---
 
-## 3. Exam Domains and Weighting (from the Official Exam Guide — 7 domains total)
+## 3. Exam Domains and Weighting
+
+### 3-A. [Latest] Exam Domains From December 7, 2026 Onward (6 domains total, from unofficial sources)
+
+The update to the exam itself has been confirmed on the official Pearson VUE page, but the details of the new domains (Learning Objectives) are **unofficial corroborated information**, cross-checked across independent articles from several third-party sites (the weights from each source have been confirmed to sum to 100%). The official learning objectives have not yet been confirmed, and this guide will be updated once the official Exam Guide (version 1.1?) becomes available.
+
+| Domain | Content Area (New) | Weight | Corresponding Old Domain |
+|---|---|---|---|
+| 1 | Task Definition and Prompting | 15% | Old Domain 1 (14%) |
+| 2 | Output Evaluation and Quality Control | **20% (highest weight)** | Old Domain 2 (21%) |
+| 3 | Capability, Model, and Context Selection | 15% | Old Domain 3 (12%; context management is now explicitly folded in) |
+| 4 | Workflow Design and Integration | 18% | Old Domain 4 (16%) |
+| 5 | Configuration and Knowledge Management | 15% | Old Domain 5 (12%; name unchanged) |
+| 6 | Responsible Use, Data Protection, and Governance | 17% | Old Domain 6 (15%; data protection explicitly added) |
+| — | ~~Troubleshooting and Optimization~~ | ~~10%~~ | **Discontinued** (old Domain 7; the sources don't say where it was folded into. It can't be concluded with certainty that troubleshooting skills themselves have disappeared from the exam — they may have been absorbed into other domains) |
+
+**Observable trends** (from analysis of unofficial articles):
+- Output evaluation and quality control remains the highest-weighted domain at 20%
+- Domains have been redefined to be more practice-oriented — for example, "context" has been explicitly folded into "model selection," and "data protection" has been explicitly added to "governance"
+- Troubleshooting is no longer a standalone domain (it appears to have been absorbed into other domains)
+
+### 3-B. [Previous version] Exam Domains From July 2026 to December 6, 2026 (7 domains total, from the official Exam Guide, version 1.0)
+
+This guide's "Domain 1–7" commentary and question-bank tags are based on the following **old (version 1.0) 7-domain structure**.
 
 | Domain | Content Area | Weight |
 |---|---|---|
@@ -69,7 +92,7 @@ This exam uses a **criterion-referenced assessment**. Each candidate is measured
 | 6 | Governance, Risk, and Responsible Use | 15% |
 | 7 | Troubleshooting and Optimization | 10% |
 
-**The highest-weighted domain is not "Prompting" but "Evaluating and Validating Outputs" (21%)**. This indicates that what the exam values most is not "the ability to get the AI to write something," but "the ability to judge whether the AI's output is actually fit for use at work."
+**The highest-weighted domain is not "Prompting" but "Evaluating and Validating Outputs" (21%)**. This indicates that what the exam values most is not "the ability to get the AI to write something," but "the ability to judge whether the AI's output is actually fit for use at work" (this trend is unchanged under the new structure).
 
 ---
 
@@ -354,6 +377,8 @@ The basic rule of thumb is to choose by job function: CCAO-F for roles that don'
 # Question Bank (36 questions total: 3 official samples + 8 original practice questions + 25 Udemy practice-exam questions)
 
 > Questions 1–3 are the **official sample questions published in Section 8 of the official Anthropic Exam Guide** (explicitly noted as not excerpted from the actual item pool). Questions 4–11 are **original practice questions** written for this guide. Questions 12–36 are questions, **confirmed against the answer key**, taken from a Udemy practice exam the user actually took (Practice Exams: Claude Certified Associate Foundations CCAO-F). All of these are unofficial and are not actual Anthropic exam questions, but questions 12–36 were actually graded and their correct answers confirmed. The questions are ordered to follow the flow of Domains 1 through 7.
+>
+> ⚠️ Each question's "domain tag" is based on the **old 7-domain structure in effect on or before December 6, 2026**. For how these map onto the new 6 domains in effect from December 7, 2026 onward, see the correspondence table in the "3. Exam Domains and Weighting" section (roughly: old Domain 1 → new Domain 1, old Domain 2 → new Domain 2, old Domain 3 → new Domain 3, old Domain 4 → new Domain 4, old Domain 5 → new Domain 5, old Domain 6 → new Domain 6, and old Domain 7 appears to have been discontinued and absorbed into other domains).
 
 ### Question 1 (Domain 2: Evaluating and Validating Outputs) — Official Sample Question
 
